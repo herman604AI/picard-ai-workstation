@@ -1,0 +1,4 @@
+NAME                   ID              SIZE      MODIFIED     
+qwen2.5:14b            7cdf5a0187d5    9.0 GB    10 hours ago    
+glm-5.3-flash:cloud    3e780905abc0    -         3 weeks ago     
+qwen3:14b              bdbd181c33f2    9.3 GB    3 weeks ago     
