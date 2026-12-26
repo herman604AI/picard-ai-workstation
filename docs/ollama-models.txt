@@ -1,4 +1,13 @@
-NAME                   ID              SIZE      MODIFIED     
-qwen2.5:14b            7cdf5a0187d5    9.0 GB    10 hours ago    
-glm-5.3-flash:cloud    3e780905abc0    -         3 weeks ago     
-qwen3:14b              bdbd181c33f2    9.3 GB    3 weeks ago     
+NAME                             ID              SIZE      MODIFIED    
+mistral-5-nano:95b-a7b-q4_K_M    2b1be44154eb    53 GB     3 days ago     
+qwen3-coder:latest               06c1097efce0    18 GB     5 days ago     
+flint:40b                        9543f736310d    22 GB     2 weeks ago    
+qwen3.8:27b-q8_0                 8f5fb6b71ea0    29 GB     2 weeks ago    
+security-analyst:latest          789df0892342    42 GB     2 weeks ago    
+bge-m3:latest                    790764642607    1.2 GB    2 weeks ago    
+qwen4:latest                     2590105c1e3f    36 GB     2 weeks ago    
+deepseek-r1:70b                  d37b54d01a76    42 GB     4 weeks ago    
+gpt-oss:20b                      f38aa0c53da5    13 GB     4 weeks ago    
+llama3.3:70b                     a6eb4748fd29    42 GB     4 weeks ago    
+gemma4:latest                    dc35e8d9c606    6.6 GB    4 weeks ago    
+gemma4-31b-64k:latest            864977663589    20 GB     4 weeks ago    

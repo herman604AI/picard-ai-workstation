@@ -1,5 +1,17 @@
 === OS ===
+Distributor ID:	Ubuntu
+Description:	Ubuntu 26.04.1 LTS
+Release:	26.04
+Codename:	resolute
 
 === CPU ===
+CPU(s):                                  24
+Model name:                              Intel(R) Core(TM) Ultra 7 270K Plus
+Thread(s) per core:                      1
+Socket(s):                               1
+NUMA node0 CPU(s):                       0-23
 
 === Memory ===
+               total        used        free      shared  buff/cache   available
+Mem:           183Gi       6.6Gi       6.4Gi       197Mi       172Gi       177Gi
+Swap:          8.0Gi       136Ki       8.0Gi
